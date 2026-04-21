@@ -21,9 +21,12 @@ let levelLowestScore = 50
 let levelHighestScore = 99
 let levels = 10
 
-let levelScoreDifference = levelLowestScore - levelHighestScore
+let levelScoreDifference = levelHighestScore - levelLowestScore
 
-let averageLevelScore = (levelLowestScore + levelHighestScore) / 2
+let levelAverageScore = levelScoreDifference / levels
 
-print("The average level score is \(averageLevelScore).")
+print("The average level score is \(levelAverageScore).")
 
+let averageLevelScore = Double(levelScoreDifference) / Double(levels)
+
+print("The correct level's average score is \(averageLevelScore).")
